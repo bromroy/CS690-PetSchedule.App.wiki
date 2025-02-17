@@ -117,4 +117,5 @@ Send notifications/reminders.
 User Interface: The application must provide a console-based UI for user interaction.
 
 ## Prototype:
-[Prototype](https://github.com/bromroy/CS690-PetSchedule.App/blob/main/PetSchedle.png)
+![](https://github.com/bromroy/CS690-PetSchedule.App/blob/main/PetScheduleWireFrame.png)
+
