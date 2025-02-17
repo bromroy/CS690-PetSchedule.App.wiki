@@ -1,4 +1,4 @@
-# scenario:
+# Project scenario:
 
 
    
@@ -110,3 +110,10 @@ Show shared task list.
 Allow task status updates.
 Send notifications/reminders.
 (See [Functional Requirement](https://github.com/bromroy/CS690-PetSchedule.App/issues/1) – Reminder & Notification System, – Collaborative 
+
+# Constraints:
+
+.NET Version: The project must use .NET 8 as the runtime environment.
+User Interface: The application must provide a console-based UI for user interaction.
+
+
