@@ -56,21 +56,18 @@ Functional Requirements:
 Display current food levels.
 Alert when inventory is low.
 Update inventory on feeding/purchase.
-(See Issue 5 – Inventory Management)
+(See [Function Requirement](https://github.com/bromroy/CS690-PetSchedule.App/issues/1) – Inventory Management)
 Non-functional Requirements:
 Accuracy and data integrity.
 Responsive updates.
-(See Issue 8 – Performance & Scalability)
-Use Case 5: Collaborative Task Tracking & Notifications
+(See [Non-Functional Requiremet](https://github.com/bromroy/CS690-PetSchedule.App/issues/2) – Performance & Scalability)
 
-Description:
+**Use Case 5: Collaborative Task Tracking & Notifications**
+
+_Description:_
 Multiple users (e.g., roommates) can view and update tasks and receive notifications.
 Functional Requirements:
 Show shared task list.
 Allow task status updates.
 Send notifications/reminders.
-(See Issue 4 – Reminder & Notification System, Issue 6 – Collaborative Task Tracking)
-Non-functional Requirements:
-Real-time updates and secure multi-user access.
-Usable interface for collaboration.
-(See Issue 7, Issue 9)
+(See [Functional Requirement](https://github.com/bromroy/CS690-PetSchedule.App/issues/1) – Reminder & Notification System, – Collaborative 
