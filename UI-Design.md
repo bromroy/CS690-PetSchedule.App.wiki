@@ -1,0 +1,3 @@
+This page focuses on the console-based user interface for PetSchedule. It explains the menu layout, prompts, and user interactions through the console. You’ll also find information on how we use Spectre.Console for a modern look and feel, including sample screenshots or mockups demonstrating the menu flow and output formatting
+
+![](https://github.com/bromroy/CS690-PetSchedule.App/blob/main/PetScheduleWire%20UI%20Design.png)
