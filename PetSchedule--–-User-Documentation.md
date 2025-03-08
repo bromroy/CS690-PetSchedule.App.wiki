@@ -113,21 +113,20 @@ Press any key to return to the menu... <br/>
 3.	Choose Event Type (1 for Feed, 2 for Walk). <br/>
 4.	Enter how many minutes from now the event should occur. <br/>
 5.	The system creates a ScheduledEvent for that time.<br/>
-Example:
-vbnet
-CopyEdit
---- SCHEDULE A NEW EVENT ---
-Enter Pet ID: 2
-Event type (1=Feed, 2=Walk): 1
-How many minutes from now to schedule? 15
-Scheduled Feed event for Pet 2 at 2025-02-17 10:30:00 UTC.
-Press any key to return to the menu...
-4.7. Manage Food Inventory
-•	What it does: Shows how much food is currently in stock and lets you add more food if needed.
-•	How to use:
-1.	Type 7 at the main menu.
-2.	The system displays the current stock (e.g., “4.0 cups”).
-3.	You can choose to add more stock by entering the amount (e.g., “10”), which updates the total.
+Example: <br/>
+
+--- SCHEDULE A NEW EVENT --- <br/>
+Enter Pet ID: 2 <br/>
+Event type (1=Feed, 2=Walk): 1 <br/>
+How many minutes from now to schedule? 15 <br/>
+Scheduled Feed event for Pet 2 at 2025-02-17 10:30:00 UTC. <br/>
+Press any key to return to the menu...<br/>
+4.7. Manage Food Inventory <br/>
+•	What it does: Shows how much food is currently in stock and lets you add more food if needed. <br/>
+•	How to use: <br/>
+1.	Type 7 at the main menu. <br/>
+2.	The system displays the current stock (e.g., “4.0 cups”). <br/>
+3.	You can choose to add more stock by entering the amount (e.g., “10”), which updates the total. <br/>
 Example: <br/>
 
 --- MANAGE FOOD INVENTORY --- <br/>
