@@ -215,7 +215,7 @@ dotnet build
 
 <hr>
 
-<h2>9. Conclusion</h2>
+<h2>9. Tip</h2>
 <p>
   By following these guidelines, you can easily contribute to PetSchedule’s codebase, 
   maintain a clean architecture, and add value without breaking existing features. 
